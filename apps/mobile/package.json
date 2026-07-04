@@ -12,7 +12,7 @@
   "dependencies": {
     "@workshop-platform/api-client": "*",
     "@workshop-platform/types": "*",
-    "expo": "~50.0.0",
+    "expo": "~57.0.2",
     "expo-router": "~3.4.0",
     "expo-status-bar": "~1.11.0",
     "react": "18.2.0",
